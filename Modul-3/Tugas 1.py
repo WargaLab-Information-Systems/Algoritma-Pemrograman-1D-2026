@@ -14,7 +14,6 @@ while True:
     else :
         continue
 
-
     jumlah = jumlah + 1
     if jarak <= 5:
         tarif = 3000
