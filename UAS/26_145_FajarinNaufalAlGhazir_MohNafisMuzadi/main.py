@@ -139,6 +139,8 @@ def jumlahMenunggu():
 # -tampilan-
 def bersih():
     os.system("clear")
+    if os.name == "nt":
+        os.system("cls")
 
 
 # -tampilan-
